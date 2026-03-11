@@ -1,0 +1,27 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	int n=0;
+	cin>>n;
+	int x=100;
+	int y=x;
+	int a,b,c;
+	for (int i=0;i<n;i++){
+	    cin>>a;
+	    for(int j=0;j<a;j++){
+	        cin>>b>>c;
+	        if(y<b){
+	            y=b;
+	        }else if(y>c){
+	            y=c;
+	        }else if(y>=b && y<=c){
+	            
+	        }
+	    }x=y;
+	    cout<<x<<"\n";
+	    
+	}
+	return 0;
+
+}
